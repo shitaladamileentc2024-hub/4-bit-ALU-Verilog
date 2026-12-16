@@ -49,10 +49,12 @@ A total of 11 test cases were performed, including:
 All 11 test cases produced the expected outputs.
 
 ## Simulation Output
-![Simulation Output](Simulation_output.png)
+![Simulation Output](Simulation_output.png.png)
+
+
 
 ## Waveform
-![ALU Waveform](ALU_waveform.png)
+![ALU Waveform](ALU_waveform.png.png)
 
 ## Learning Outcomes
 - Understanding of Verilog HDL.
